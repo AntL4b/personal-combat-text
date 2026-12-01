@@ -35,7 +35,7 @@ The options panel:
   - reset buttons for the position and the size;
   - the full list of chat commands.
 - **Lightweight and safe**: the addon never replaces Blizzard code, it only adds hooks. With the default settings it changes nothing at all.
-- **Built for the Midnight API (12.x)**: works with the new protected combat values and does not cause taint errors.
+- **Works with the game's protected combat values**: it does not cause taint errors.
 - Settings are saved account-wide.
 
 ## Chat commands
@@ -59,7 +59,6 @@ Blizzard's floating combat text must be turned on: *Options > Combat > Scrolling
 ## Compatibility
 
 - WoW Forever (Interface 16001)
-- Retail / Midnight 12.x
 
 ## Feedback
 
