@@ -1,0 +1,4 @@
+package-as: PersonalCombatText
+
+ignore:
+  - media
