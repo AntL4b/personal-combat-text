@@ -1,4 +1,4 @@
-## Interface: 16001, 120100, 120105, 120107
+## Interface: 16001
 ## Title: Personal Combat Text
 ## Notes: Moves all of Blizzard's personal floating combat text (damage, healing, misses, reputation...) to a place you choose.
 ## Author: AntL4b
