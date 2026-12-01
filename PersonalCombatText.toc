@@ -1,7 +1,7 @@
 ## Interface: 16001, 120100, 120105, 120107
 ## Title: Personal Combat Text
 ## Notes: Moves all of Blizzard's personal floating combat text (damage, healing, misses, reputation...) to a place you choose.
-## Author: lepre
+## Author: AntL4b
 ## Version: 1.0
 ## IconTexture: Interface\AddOns\PersonalCombatText\pct-icon
 ## SavedVariables: PersonalCombatTextDB
